@@ -6,7 +6,7 @@ Tag
 
 In  http://github.com/mesosphere/kubernetes
 
-- [ ] create a release branch with all necessary cherry-picks, e.g. `release-v0.6-v1.0`
+- [ ] create or update a release branch with all necessary cherry-picks, e.g. `release-v0.6-v1.0` (in exceptional situations this can be called `release-v0.6.1-v1.0.0`).
 
   The release branch is without the 3rd digits to allow further minor version updates of the branch names without switching names all the time. Moreover, we should try to keep a linear version history between releases with minor version updates.
 

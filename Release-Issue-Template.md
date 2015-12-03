@@ -24,6 +24,16 @@ In https://github.com/mesosphere/kubernetes-mesos/ images/docs:
 - [ ] `make clean`
 - [ ] build docker image: `make image`
 - [ ] push docker image: `make push`
+- [ ] push docker image: `make github-release-assets`
+- [ ] add release notes with the changes to the release description on http://github.com/mesosphere/kubernetes/releases
+
+  Useful command to let latest mesosphere pull requests (e3188f6ee7007000c5daf525c8cc32b4c5bf4ba8 is the first common commit between the release branch and master):
+
+```bash
+git log --oneline --first-parent e3188f6ee7007000c5daf525c8cc32b4c5bf4ba8..upstream/master | \
+grep -i mesos | sed 's,^\([^ ]*\).*#\([0-9]*\) from \(.*\)$,- [ ] http://github.com/kubernetes/kubernetes/pull/\2 \1 \3,' | \
+sed '1!G;h;$!d'
+```
 
 In https://github.com/mesosphere/multiverse:
 
@@ -56,8 +66,3 @@ staging rebuild to happen (usually within 1h);
   - project: DOCS
   - owner: joel hamill
 - [ ] run and verify functionality of the k8s guestbook as a sanity check
-
-Useful command to let latest mesosphere pull requests (e3188f6ee7007000c5daf525c8cc32b4c5bf4ba8 is the first common commit between the release branch and master):
-```
-git log --oneline --first-parent e3188f6ee7007000c5daf525c8cc32b4c5bf4ba8..upstream/master | grep -i mesos | sed 's,^\([^ ]*\).*#\([0-9]*\) from \(.*\)$,- [ ] http://github.com/kubernetes/kubernetes/pull/\2 \1 \3,' | sed '1!G;h;$!d'
-```

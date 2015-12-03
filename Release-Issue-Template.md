@@ -1,0 +1,60 @@
+Release steps
+======
+
+Tag
+----
+
+In  http://github.com/mesosphere/kubernetes
+
+- [ ] create a release branch with all necessary cherry-picks, e.g. `release-v0.6-v1.0`
+
+  The release branch is without the 3rd digits to allow further minor version updates of the branch names without switching names all the time. Moreover, we should try to keep a linear version history between releases with minor version updates.
+
+- [ ] tag release branch with e.g. `v0.6.6-v1.0.6`
+
+In  http://github.com/mesosphere/kubernetes-mesos
+
+- [ ] tag master branch of with e.g. `v0.6.6`
+
+Build
+------
+
+In https://github.com/mesosphere/kubernetes-mesos/ images/docs:
+
+- [ ] `make clean`
+- [ ] build docker image: `make image`
+- [ ] push docker image: `make push`
+
+In https://github.com/mesosphere/multiverse:
+
+- [ ] create release branch, e.g. `kubernetes-v0.6.6-v1.0.6`
+- [ ] update version in package.json, 
+- [ ] update config.json (docker image version)
+- [ ] create PR against `version-1.x`
+
+In https://github.com/mesosphere/mesosphere-docs:
+
+- [ ] create PR in  w/ updated build #'s, link it to the multiverse PR and mark it WIP until multiverse PR merges
+
+Wait for Multiverse LGTM
+---------------------
+
+In http://github.com/mesosphere/mesosphere-docs:
+
+- [ ] merge multiverse
+
+Once multiverse PR merges
+---------------------
+
+- [ ] merge the http://github.com/mesosphere/mesosphere-docs changes and wait for
+staging rebuild to happen (usually within 1h); 
+- [ ] verify that your version bump changes are good (manually walk through the steps in the entire doc)
+- [ ] file a ticket in JIRA to request a merge from staging to prod (link to the GH PR)
+  - project: DOCS
+  - owner: joel hamill
+- [ ] run and verify functionality of the k8s guestbook as a sanity check
+
+Useful command to let latest mesosphere pull requests (e3188f6ee7007000c5daf525c8cc32b4c5bf4ba8 is the first common commit between the release branch and master):
+```
+git log --oneline --first-parent e3188f6ee7007000c5daf525c8cc32b4c5bf4ba8..upstream/master | grep -i mesos | sed 's,^\([^ ]*\).*#\([0-9]*\) from \(.*\)$,- [ ] http://github.com/kubernetes/kubernetes/pull/\2 \1 \3,' | sed '1!G;h;$!d'
+```

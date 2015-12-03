@@ -34,7 +34,10 @@ In https://github.com/mesosphere/multiverse:
 
 In https://github.com/mesosphere/mesosphere-docs:
 
-- [ ] create PR in  w/ updated build #'s, link it to the multiverse PR and mark it WIP until multiverse PR merges
+- [ ] create PR:
+  - use the current master version as a base and update all http links to point to the to be released version.
+  - add a xref to the corresponding multiverse PR in the description
+  - prefix the PR title with WIP/DO-NOT-MERGE until the multiverse PR merges.
 
 Wait for Multiverse LGTM
 ---------------------

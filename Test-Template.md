@@ -1,4 +1,4 @@
-- test ubercontainer failover onto another host when the original host fails: mesosphere/kubernetes-mesos#583
+- test ubercontainer failover onto another host when the original host fails (compare mesosphere/kubernetes-mesos#583)
   - [ ] pods should keep running on other hosts
   - [ ] pods on killed host should be restarted (if backed by rc)
   - [ ] dns resolution should keep working: in busybox container `nslookup kube-ui.kube-system.svc.cluster.local`

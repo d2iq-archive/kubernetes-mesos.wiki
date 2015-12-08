@@ -5,5 +5,5 @@
   - [ ] dns resolution should work for new services: launch nginx pod and service. Test in busybox container  `nslookup nginx.service.svc.cluster.local`.
 - [ ] deploy `examples/guestbook`. Try posting something in the web UI.
 - [ ] execute dcos kubectl version
-- [ ] do 2h+ soak testing w/ hack/resizeFrontend.sh
+- [ ] do 2h+ soak testing w/ [hack/resizeFrontend.sh](https://github.com/mesosphere/kubernetes-mesos/blob/master/hack/resizingFrontend.sh)
 - [ ] smoke test Mesos-DNS via a busybox test container executing `nslookup kubernetes.mesos.local`.

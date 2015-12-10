@@ -48,6 +48,8 @@ In https://github.com/mesosphere/kubernetes-mesos/ images/docs:
 - [ ] push docker image: `make github-release-assets`
 - [ ] add release notes with the changes to the release description on http://github.com/mesosphere/kubernetes/releases
 
+Note: to push images you need authorization for the `mesosphere/kubernetes` docker hub image. Contact any SRE for getting authorization.
+
   Useful command to let latest mesosphere pull requests (e3188f6ee7007000c5daf525c8cc32b4c5bf4ba8 is the first common commit between the release branch and master):
 
 ```bash

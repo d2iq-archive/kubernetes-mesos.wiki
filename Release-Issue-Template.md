@@ -56,7 +56,7 @@ Note: to push images you need authorization for the `mesosphere/kubernetes` dock
 
 ```bash
 git log --oneline --first-parent e3188f6ee7007000c5daf525c8cc32b4c5bf4ba8..upstream/master | \
-grep -i mesos | sed 's,^\([^ ]*\).*#\([0-9]*\) from \(.*\)$,- [ ] http://github.com/kubernetes/kubernetes/pull/\2 \1 \3,' | \
+grep -i mesos | sed 's,^\([^ ]*\).*#\([0-9]*\) from \(.*\)$,- \3 http://github.com/kubernetes/kubernetes/pull/\2,' | \
 sed '1!G;h;$!d'
 ```
 

@@ -9,16 +9,16 @@ In  http://github.com/mesosphere/kubernetes
 - [ ] create or update a release branch with all necessary cherry-picks, e.g. `release-v0.6-v1.0` (in exceptional situations this can be called `release-v0.6.1-v1.0.0`).
 
   - find the first relevant merge commit which is not cherry-picked yet in the following list:
-```
-$ git log --oneline --first-parent upstream/master | grep -i mesos
-```
+
+    `$ git log --oneline --first-parent upstream/master | grep -i mesos`
+
   - cherry-pick those merge commits which should be part of the release using:
-```
-$ git cherry-pick -m 1 <sha>
-```
+
+    `$ git cherry-pick -m 1 <sha>`.
+    
     Do the usual cherry-pick conflict resolution with `add` and `cherry-pick --continue` if necessary.
 
-  The release branch is without the 3rd digits to allow further minor version updates of the branch names without switching names all the time. Moreover, we should try to keep a linear version history between releases with minor version updates.
+  - The release branch is without the 3rd digits to allow further minor version updates of the branch names without switching names all the time. Moreover, we should try to keep a linear version history between releases with minor version updates.
 
 - [ ] tag release branch with e.g. `v0.6.6-v1.0.6`
 

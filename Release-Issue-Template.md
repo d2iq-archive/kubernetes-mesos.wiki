@@ -34,6 +34,7 @@ In  http://github.com/mesosphere/kubernetes
 
 In  http://github.com/mesosphere/kubernetes-mesos
 
+- [ ] Bump `GIT_REF` version in Makefile to `v0.6.6-v1.0.6`, commit and push
 - [ ] tag master branch of with e.g. `v0.6.6`
 
 Build

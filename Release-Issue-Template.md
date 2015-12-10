@@ -67,6 +67,8 @@ In https://github.com/mesosphere/multiverse:
 - [ ] copy `repo/packages/K/kubernetes/<n>` to `repo/packages/K/kubernetes/<n+1>`
 - [ ] update version in package.json, 
 - [ ] update config.json (docker image version)
+- [ ] commit as `Initial Kubernetes-Mesos v0.6.6-v1.0.6`
+- [ ] execute `scripts/build.sh` and commit changes **as independent commit**
 - [ ] create PR against `version-1.x`
 
 In https://github.com/mesosphere/mesosphere-docs:

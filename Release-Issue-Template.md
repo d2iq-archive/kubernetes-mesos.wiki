@@ -1,6 +1,16 @@
 Release steps
 ======
 
+Prerequisites
+---
+Take care to have all remote branches and tags up-to-date:
+```
+$ git fetch origin
+$ git fetch origin --tags
+$ git fetch upstream
+$ git fetch upstream --tags
+```
+
 Tag
 ----
 

@@ -11,6 +11,8 @@ $ git fetch upstream
 $ git fetch upstream --tags
 ```
 
+Make any final updates to the [Known Issues](https://github.com/kubernetes/kubernetes/blob/master/contrib/mesos/docs/issues.md) document.
+
 Tag
 ----
 

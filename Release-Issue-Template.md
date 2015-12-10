@@ -42,7 +42,7 @@ Build
 In https://github.com/mesosphere/kubernetes-mesos/ images/docs:
 
 - [ ] `make clean`
-- [ ] build docker image: `make image`
+- [ ] build docker image: `make build`
 - [ ] push docker image: `make push`
 - [ ] push docker image: `make github-release-assets`
 - [ ] add release notes with the changes to the release description on http://github.com/mesosphere/kubernetes/releases

@@ -64,6 +64,7 @@ sed '1!G;h;$!d'
 In https://github.com/mesosphere/multiverse:
 
 - [ ] create release branch, e.g. `kubernetes-v0.6.6-v1.0.6`
+- [ ] copy repo/packages/K/kubernetes/<n> to repo/packages/K/kubernetes/<n+1>
 - [ ] update version in package.json, 
 - [ ] update config.json (docker image version)
 - [ ] create PR against `version-1.x`

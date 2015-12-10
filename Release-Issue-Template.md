@@ -48,7 +48,8 @@ In https://github.com/mesosphere/kubernetes-mesos/ images/docs:
 - [ ] build docker image: `make build`
 - [ ] push docker image: `make push`
 - [ ] push docker image: `make github-release-assets`
-- [ ] add release notes with the changes to the release description on http://github.com/mesosphere/kubernetes/releases
+- [ ] Modify the title of the created release draft to "Release Candidate of Kubernetes on Mesos v0.6.6-v1.0.6"
+- [ ] add release notes with the changes to the release description on http://github.com/mesosphere/kubernetes/releases following the format of previous releases.
 
 Note: to push images you need authorization for the `mesosphere/kubernetes` docker hub image. Contact any SRE for getting authorization.
 

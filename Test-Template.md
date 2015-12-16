@@ -6,7 +6,7 @@
 - [ ] deploy `examples/guestbook`. Try posting something in the web UI.
 - [ ] execute `dcos kubectl version`
 - [ ] do 2h+ soak testing w/ [hack/resizeFrontend.sh](https://github.com/mesosphere/kubernetes-mesos/blob/master/hack/resizingFrontend.sh)
-- [ ] smoke test Mesos-DNS via a busybox test container executing `nslookup kubernetes.mesos.local`.
+- [ ] smoke test Mesos-DNS via a busybox test container executing `nslookup kubernetes.mesos`.
 
 **ubercontainer failover**
 

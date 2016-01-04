@@ -7,6 +7,7 @@
 - [ ] execute `dcos kubectl version`
 - [ ] do 2h+ soak testing w/ [hack/resizeFrontend.sh](https://github.com/mesosphere/kubernetes-mesos/blob/master/hack/resizingFrontend.sh)
 - [ ] smoke test Mesos-DNS via a busybox test container executing `nslookup kubernetes.mesos`.
+- [ ] smote test roles support using a simple nginx pod (see **[1]**).  Install with `dcos kubectl create -f nginxpub.yaml`, wait ~1min. and open the link "Master IP addresses:" available in CCM. One should see the nginx landing page.
 
 **ubercontainer failover**
 
@@ -15,4 +16,23 @@ Find out which slave ID runs the kubernetes ubercontainer in the DCOS UI, then s
 ```
 $ dcos node ssh --master-proxy --slave=xxxxxx-yyyy-4cab-b1fb-3c92a11cdd2d-S1
 $ sudo systemctl stop dcos-mesos-slave.service
+```
+
+**[1]** Sample roles enabled public nginx pod `nginxpub.yaml`:
+```
+apiVersion: v1
+kind: Pod
+metadata:
+  name: nginxpub
+  annotations:
+    k8s.mesosphere.io/roles: "slave_public"
+  labels:
+    app: nginxpub
+spec:
+  containers:
+  - name: nginxpub
+    image: nginx
+    ports:
+    - containerPort: 80
+      hostPort: 80
 ```

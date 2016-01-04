@@ -7,7 +7,7 @@
 - [ ] execute `dcos kubectl version`
 - [ ] do 2h+ soak testing w/ [hack/resizeFrontend.sh](https://github.com/mesosphere/kubernetes-mesos/blob/master/hack/resizingFrontend.sh)
 - [ ] smoke test Mesos-DNS via a busybox test container executing `nslookup kubernetes.mesos`.
-- [ ] smote test roles support using a simple nginx pod (see **[1]**).  Install with `dcos kubectl create -f nginxpub.yaml`, wait ~1min. and open the link "Master IP addresses:" available in CCM. One should see the nginx landing page.
+- [ ] smoke test roles support using a simple nginx pod (see **[1]**).  Install with `dcos kubectl create -f nginxpub.yaml`, wait ~1min. and open the link "Master IP addresses:" available in CCM. One should see the nginx landing page.
 
 **ubercontainer failover**
 
